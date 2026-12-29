@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>נהג אוטובוס - משחק נהיגה</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+<div id="appBody">
+  <canvas id="gameCanvas" width="390" height="844"></canvas>
+  <div id="uiLayer">
+    <div id="topBar">
+      <div id="scoreChip"><span id="scoreLabel">ניקוד:</span> <span id="scoreValue">0</span></div>
+      <div id="dayChip"><span id="dayLabel">יום</span> <span id="dayValue">1</span></div>
+      <div id="btnPause">השהיה</div>
+    </div>
+    <div id="stopChip"><span id="stopLabel">תחנה</span> <span id="stopValue">1 / 8</span></div>
+    <div id="farePanel">
+      <div id="farePassengers">נוסעים: 0</div>
+      <div id="fareChange">עודף: ₪0.00</div>
+    </div>
+    <div id="minimap">מפה</div>
+    <div id="mirrorLeft"><span id="mirrorLeftLabel">מראה שמאל</span></div>
+    <div id="mirrorRight"><span id="mirrorRightLabel">מראה ימין</span></div>
+    <div id="wheelPanel">
+      <div id="steeringWheel"><div id="wheelMark"></div></div>
+    </div>
+    <div id="pedalBrake">בלם</div>
+    <div id="pedalGas">גז</div>
+    <div id="btnDoors">דלתות: סגורות</div>
+    <div id="speedoPanel">
+      <div id="speedoLabel">מהירות</div>
+      <div id="speedoValue">0</div>
+      <div id="speedoUnit">קמ״ש</div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
